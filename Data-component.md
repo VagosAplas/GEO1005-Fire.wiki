@@ -28,7 +28,7 @@
                 * The building type as an attribute of the 'TYPE_BUILD' layer (string).
 
                 * The population (integer) in each building is an attribute of the 'TYPE_BUILD' layer.
-                
+
 * data (structure) requirements
 * output format: QGIS layers
 * functions created for data handling
