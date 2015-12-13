@@ -1,6 +1,8 @@
 Describe the rationale behind the choice of data for the given scenario.
 
 Describe in specific terms the data component of the SDSS:
+
+
 The data that 
 Fire Hydrant
 River
