@@ -1,3 +1,5 @@
+![UML ](https://github.com/VagosAplas/GEO1005-Fire/blob/master/UML.png)
+
 * When there is a emergent fire happened; police, fire brigades and ambulance are required at the fire location. The shortest route for police car, fire trucks and ambulance to the fire location needs to be calculated. 
 
 * The area affected by smoke and fire change with the time and weather; therefore, it is significant to provide the updated affected area and buildings.
