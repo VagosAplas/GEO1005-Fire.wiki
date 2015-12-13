@@ -6,13 +6,21 @@ The fire can happen either during the day time or in the night, therefore, popul
 Describe in specific terms the data component of the SDSS:
 
 * type of data used: 
+
                      * Maps are downloaded from InaSafe and peadock.
+
                      * Smoke buffer and hydrants buffer as polygons.
+
                      * Hydrants locations as points. 
+
 * input format: 
+
                 * Maps are in the form of vector layer.
+
                 * The background map downloaded from peadock is in .png format. 
+
                 * The building type as an attribute of the 'TYPE_BUILD' layer is string.
+
                 * The population(integer) in each building is an attribute of the 'TYPE_BUILD' layer.
                 
 * data (structure) requirements
