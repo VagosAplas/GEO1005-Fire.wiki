@@ -13,21 +13,21 @@
 
 * type of data used: 
 
-            -Data of river, street and building type from InaSafe and PDOK.
+        -Data of river, street and building type from InaSafe and PDOK.
 
-            -Fire hydrants locations as points.
+        -Fire hydrants locations as points.
 
-            -Smoke buffer as polygons.
+        -Smoke buffer as polygons.
 
 * input format: 
 
-            -Maps are in the form of vector layers.
+        -Maps are in the form of vector layers.
 
-            -The background map downloaded from PDOK (.png format). 
+        -The background map downloaded from PDOK (.png format). 
 
-            -The building type as an attribute of the 'TYPE_BUILD' layer (string).
+        -The building type as an attribute of the 'TYPE_BUILD' layer (string).
 
-            -The population (integer) in each building is an attribute of the 'TYPE_BUILD' layer.
+        -The population (integer) in each building is an attribute of the 'TYPE_BUILD' layer.
 
 * data (structure) requirements
 * output format: QGIS layers
