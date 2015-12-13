@@ -1,3 +1,5 @@
+## Data Model:
+
 ![UML ](https://github.com/VagosAplas/GEO1005-Fire/blob/master/UML.png)
 
 * When there is an emergent fire incident; police, fire brigades and medical care are required at the fire location. The shortest route for police car, fire truck and ambulance to the fire location needs to be calculated. 
@@ -7,7 +9,7 @@
 * The fire can happen either during the day time or in the night, therefore, population of people in buildings in both day and night are added as attributes.
  
 
-Describe in specific terms the data component of the SDSS:
+**Describe in specific terms the data component of the SDSS:**
 
 * type of data used: 
 
