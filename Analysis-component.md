@@ -1,5 +1,6 @@
-(Describe the rationale behind the choice of analysis methods for the given scenario.)
-(Describe in specific terms the analysis component of the SDSS:)
+The fire has appeared in a commercial building in the Center of Delft. The analysis methods that need to be done are related to the incident and the safety of the people. In order to achieve a fast and effective result the command center sends information to the different services and specifically to the fire brigades.
+
+Firstly, the computation of the shortest route for the fire brigades to the fire is illustrated in a map of the area. The fire location and the fire station appear to the map. Secondly, the water sources (fire hydrants and rivers) that are located 100m from the fire are provided. The next step is the evacuation of the surrounding buildings. This process takes into consideration the spreading of the fire (smoke), the population and the typeo f the surrounding buildings, in order to highligt the buildings that need to be firstly evacuated.
 
 **Analysis workflow:**
 
@@ -7,6 +8,9 @@
 
 **Spatial analysis algorithms:**
 
+* shortest path
+* buffer
+* clip
 
 **Functions created for data analysis:**
 
