@@ -4,6 +4,7 @@ Describe in specific terms the data component of the SDSS:
 
 
 The data that 
+
 Fire Hydrant
 River
 Street
