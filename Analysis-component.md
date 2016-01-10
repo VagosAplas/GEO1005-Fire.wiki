@@ -3,7 +3,7 @@ The fire has appeared in a commercial building in the Center of Delft. The analy
 Firstly, the computation of the shortest route for the fire brigades to the fire is illustrated in a map of the area. The fire location and the fire station appear to the map. The command center is able to add obstacles to the map and control the result of the shortest route. This can avoid crowded areas an can provide a faster route to the fire brigades. Secondly, the water sources (fire hydrants and rivers) that are located 100m from the fire are provided. The next step is the evacuation of the surrounding buildings. This process takes into consideration the spreading of the fire (smoke), the population and the type of the surrounding buildings, in order to highligt the buildings that need to be firstly evacuated.
 
 **Analysis workflow:**
-
+More analytic....
 
 
 **Spatial analysis algorithms:**
