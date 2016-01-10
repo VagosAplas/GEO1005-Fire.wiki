@@ -4,7 +4,7 @@ Firstly, the computation of the shortest route for the fire brigades to the fire
 
 **Analysis workflow:**
 
-![workflow](https://github.com/VagosAplas/GEO1005-Fire/blob/master/workflow.PNG)
+
 
 **Spatial analysis algorithms:**
 
