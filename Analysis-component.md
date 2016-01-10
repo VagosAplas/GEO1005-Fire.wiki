@@ -2,7 +2,7 @@ The fire has appeared in a commercial building in the Center of Delft. The analy
 
 The plugin consists of 5 different tabs, General, Data, Analysis, Visualisation and Reporting.
 
-At the General tab, the scenario (Data.qgs) is loaded and the different services can be chosen through the different buttons. Each service button reveals the specific service on the map.
+At the General tab, the scenario (Data.qgs) is loaded and the different services can be chosen through the different buttons. Each service button reveals the specific service (Police Station, Fire Station, Hospital) on the map.
 
 The Data tab is related with the input data of the scenario. The user can choose the data that he wants to have on the map. There is also a clear option, where the user can choose the layer that wants to clear from the depicted map.
 
