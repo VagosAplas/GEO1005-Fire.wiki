@@ -8,9 +8,8 @@ This Qgis plugin is utilized when there is an emergent fire incident; the comman
 
 ### Data Input:
 
-Shapefiles
 
-The data required are:
+The data required are (shapefiles):
 
 * Building, polygons
 * Road, polylines
