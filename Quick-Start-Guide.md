@@ -1,4 +1,6 @@
 ## Step by step instructions on how to use the plugin:
+***
+
 
 * Save the folder GEO1005-Fire in the C folder (C:\GEO1005-Fire).
 * Open the QGIS.
