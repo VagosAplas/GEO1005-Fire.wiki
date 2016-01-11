@@ -12,6 +12,8 @@ The **Report tab** provides information about the event, informing the use about
 
 Finally, the **Save tab** allows the user to save the map as an image (.png).
 
+***
+
 **Spatial analysis algorithms:**
 
 * shortest path
