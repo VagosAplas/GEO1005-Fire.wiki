@@ -16,6 +16,7 @@
 ![](https://github.com/VagosAplas/GEO1005-Fire/blob/master/step%20by%20ste%20pictures/3.png) 
  
 * The plugin opens. It contains 5 different tabs (General, Data, Analysis, Reporting, Save).
+
 ### General tab: 
 
 ![](https://github.com/VagosAplas/GEO1005-Fire/blob/master/step%20by%20ste%20pictures/4.png) 
