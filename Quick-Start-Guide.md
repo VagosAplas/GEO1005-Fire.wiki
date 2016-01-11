@@ -1,4 +1,4 @@
-# Step by step instructions on how to use the plugin:
+## Step by step instructions on how to use the plugin:
 
 * Save the folder GEO1005-Fire in the C folder (C:\GEO1005-Fire).
 * Open the QGIS.
@@ -15,7 +15,7 @@
 ![](https://github.com/VagosAplas/GEO1005-Fire/blob/master/step%20by%20ste%20pictures/3.png) 
  
 * The plugin opens. It contains 5 different tabs (General, Data, Analysis, Reporting, Save).
-## General tab: 
+### General tab: 
 
 ![](https://github.com/VagosAplas/GEO1005-Fire/blob/master/step%20by%20ste%20pictures/4.png) 
 
@@ -25,7 +25,7 @@
  
 * Choose which service you need (Police Station, Fire Station, Hospital).The location of every service is depicted on the map.
 
-## Data tab:
+### Data tab:
 * Select the layer(s) (None (as default), Event, Smoke, Obstacles, Fire_Hydrant, Origin_Destination, River, Pedestrian, Road, Building, Police_Station, Fire_Station, Hospital, Delft) you want to show on the canvas.
 
 ![](https://github.com/VagosAplas/GEO1005-Fire/blob/master/step%20by%20ste%20pictures/6.png)  
@@ -34,7 +34,7 @@
 
 ![](https://github.com/VagosAplas/GEO1005-Fire/blob/master/step%20by%20ste%20pictures/7.png)  
 
-## Analysis tab:
+### Analysis tab:
 
 ![](https://github.com/VagosAplas/GEO1005-Fire/blob/master/step%20by%20ste%20pictures/8.png)   
  
@@ -75,7 +75,7 @@
   
 * Click the button to have the information about the fire location, fire event and the affected building reported. The number of the threatened buildings and the population that need to be evacuated, are provided for decision making.
 
-## Save tab:
+### Save tab:
 
 ![](https://github.com/VagosAplas/GEO1005-Fire/blob/master/step%20by%20ste%20pictures/16.png)  
   
