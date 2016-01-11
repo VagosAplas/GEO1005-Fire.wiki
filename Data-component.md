@@ -9,7 +9,9 @@ This Qgis plugin is utilized When there is an emergent fire incident; the comman
 ### Data Input:
 
 Shapefiles
-* The data required are:
+
+The data required are:
+
 * Building, polygons
 * Road, polylines
 * Pedestrian routes, polylines
@@ -21,20 +23,29 @@ Shapefiles
 * Obstacles, polygons
 
 All data must be inputed as shapefiles (*.shp) of the type mentrioned.
+
 Other data:
+
 * Buildings land use, 'TYPE_BUILD' layer, building type (string)
 * Residents,'TYPE_BUILD' layer, population (integer)
 
 ### Data Output:
+
 The outputs are:
+
 Layers:
+
 * Shortest route, polyline
 * Threatened area, polygons
 * Available hydrants, points
 * Water buffer, polygon
+
 Other output:
+
 The map can be saved as image.
+
 * Image (*.png) 
+
 ## Functions created for data handling
 
 * Shortest path
