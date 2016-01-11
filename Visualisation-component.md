@@ -24,6 +24,7 @@ The available layers and the colors used are:
    * Police, dark blue polygons 
    * Hospital, green polygons
    * Fire Station, dark red polygons
+
 ***
 
 
