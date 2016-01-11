@@ -21,7 +21,7 @@ The data required are (shapefiles):
 * Smoke, polygons
 * Obstacles, polygons
 
-All data must be inputed as shapefiles (*.shp) of the type mentrioned.
+All data must be inputed as shapefiles (*.shp) of the type mentioned.
 
 Other data:
 
