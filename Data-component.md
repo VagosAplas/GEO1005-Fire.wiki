@@ -1,6 +1,6 @@
 # Data Model:
 
-![UML ](https://github.com/VagosAplas/GEO1005-Fire/blob/master/UML.png)
+![UML ](https://github.com/VagosAplas/GEO1005-Fire/blob/master/UML.jpg)
 
 ## Introduction
 
