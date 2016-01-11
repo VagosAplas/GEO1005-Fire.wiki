@@ -1,4 +1,4 @@
-The fire has appeared in a commercial building in the Center of Delft. The analysis methods that need to be done are related to the incident and the safety of the people. In order to achieve a fast and effective result the Command Center sends information to the different services (Police Station, Fire Station, Hospital). The FireSDSS plugin is addressed specifically to the Fire Station. The Fire Brigades collect the information that they need about the incident.
+The fire has appeared in a commercial building in the Center of Delft. The analysis methods that need to be done are related to the incident and the safety of the people. In order to achieve a fast and effective result the Command Center sends information to the different services (Police Station, Fire Station, Hospital). The FireSDSS plugin supports specifically the Fire Stations and provide the Fire Brigades with the information needed, concerning the incident.
 
 The plugin consists of 5 different tabs, General, Data, Analysis, Visualisation and Save.
 
