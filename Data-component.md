@@ -35,4 +35,8 @@ Layers:
 Other output:
 The map can be saved as image.
 * Image (*.png) 
-Functions created for data handling
+## Functions created for data handling
+
+* Shortest path
+* Buffer
+* Intersection
