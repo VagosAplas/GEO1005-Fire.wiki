@@ -27,6 +27,7 @@
 * Choose which service you need (Police Station, Fire Station, Hospital).The location of every service is depicted on the map.
 
 ### Data tab:
+
 * Select the layer(s) (None (as default), Event, Smoke, Obstacles, Fire_Hydrant, Origin_Destination, River, Pedestrian, Road, Building, Police_Station, Fire_Station, Hospital, Delft) you want to show on the canvas.
 
 ![](https://github.com/VagosAplas/GEO1005-Fire/blob/master/step%20by%20ste%20pictures/6.png)  
