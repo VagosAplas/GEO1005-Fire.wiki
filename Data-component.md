@@ -1,35 +1,38 @@
-## Data Model:
+# Data Model:
 
 ![UML ](https://github.com/VagosAplas/GEO1005-Fire/blob/master/UML.png)
 
-* When there is an emergent fire incident; police, fire brigades and medical care are required at the fire location. The shortest route for police car, fire truck and ambulance to the fire location needs to be calculated. 
+## Introduction
 
-* The area that is affected, by smoke and fire, changes, due to time and weather; therefore, it is significant to provide the updated affected area and buildings.
+This Qgis plugin is utilized When there is an emergent fire incident; the command centre is required to inform the fire brigades on the shortest route to the fire incident. Also, the threatened buildings and the available hydrants must be provided. The data required are:
 
-* Fire incidents might happen during day or night, therefore, residents in buildings for both, day and night, are added as attributes.
- 
+### Data Input:
 
-**Describe in specific terms the data component of the SDSS:**
+Shapefiles
+* The data required are:
+* Building, polygons
+* Road, polylines
+* Pedestrian routes, polylines
+* River, polylines
+* Fire hydrants, points
+* Fire station, polygon
+* Fire event, polygon
+* Smoke, polygons
+* Obstacles, polygons
 
-* type of data used: 
+All data must be inputed as shapefiles (*.shp) of the type mentrioned.
+Other data:
+* Buildings land use, 'TYPE_BUILD' layer, building type (string)
+* Residents,'TYPE_BUILD' layer, population (integer)
 
-      * Data of river, street and building type from InaSafe and PDOK.
-
-      * Fire hydrants locations as points.
-
-      * Smoke buffer as polygons.
-
-* input format: 
-
-      * Maps are in the form of vector layers.
-
-      * The background map downloaded from PDOK (.png format). 
-
-      * The building type as an attribute of the 'TYPE_BUILD' layer (string).
-
-      * The population (integer) in each building is an attribute of the 'TYPE_BUILD' layer.
-
-* data (structure) requirements
-* output format: QGIS layers
-* functions created for data handling
-* other packages and functions used for data handling (if any)
+### Data Output:
+The outputs are:
+Layers:
+* Shortest route, polyline
+* Threatened area, polygons
+* Available hydrants, points
+* Water buffer, polygon
+Other output:
+The map can be saved as image.
+* Image (*.png) 
+Functions created for data handling
