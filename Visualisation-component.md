@@ -15,7 +15,7 @@ The available layers and the colors used are:
 * Available Hydrants, red hydrants (bigger than hydrants)
 * River, blue polylines
 * Roads, blue-gray polylines
-* Pedestrian paths, pale gray polylines (thiner than roads)
+* Pedestrian paths, pale gray polylines (thinner than roads)
 * Buildings
    * Church, pale brown polygons
    * Commercial, pink polygons
