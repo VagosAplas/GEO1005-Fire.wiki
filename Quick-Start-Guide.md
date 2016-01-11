@@ -8,7 +8,7 @@
 
 * Download the plugin FireSDSS.
 
-![](https://github.com/VagosAplas/GEO1005-Fire/blob/master/step%20by%20ste%20pictures/1.png)  
+![](https://github.com/VagosAplas/GEO1005-Fire/blob/master/step%20by%20ste%20pictures/2.png)  
 
 * Push the plugin button.
 
