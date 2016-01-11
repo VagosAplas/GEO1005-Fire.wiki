@@ -4,7 +4,7 @@
 
 ## Introduction
 
-This Qgis plugin is utilized when there is an emergent fire incident; the command centre is required to inform the fire brigades on the shortest route to the fire incident. Also, the threatened buildings and the available hydrants must be provided. The data required are:
+This Qgis plugin is utilized when there is an emergent fire incident; the command centre is required to inform the fire brigades on the shortest route to the fire incident. Also, the threatened buildings and the available hydrants must be provided.
 
 ### Data Input:
 
