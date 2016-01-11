@@ -1,11 +1,3 @@
-Describe the rationale behind the choice of visualisation techniques for the given scenario.
-
-Describe in specific terms the visualisation component of the SDSS:
-* visualisation elements (maps and/or charts)
-* design characteristics of individual elements
-* functions created for data visualisation
-* other packages and functions used for data visualisation (if any)
-
 # Fire in Delft
 
 ## Scenario Interface
@@ -32,6 +24,8 @@ The available layers and the colors used are:
    * Police, dark blue polygons 
    * Hospital, green polygons
    * Fire Station, dark red polygons
+***
+
 
 ## User Interface
 In the **General Tab**, after the scenario is loaded, the user can select one of the three services (polices, fire brigades, medics) and display the position of each one of them in the map. In the **Data Tab**, the user can select which layers to display. Through the **Analysis Tab**, the user can select to visualize the Shortest route, the available hydrans, the smoke (through the time manager) and the threatend area. In the **Reporting Tab**, information about the Affected Buildings and the Affected Population, the Threatened Buildings and the Threatened Population (during day and night) is visible. Finally, the start and the end of the fire event is available. 
