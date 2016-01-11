@@ -9,7 +9,7 @@ The main map is loaded once the scenario is loaded. The layers that are active c
 
 The available layers and the colors used are: 
 * Event, Bright Red, to locate easily the fire event.
-* Smoke, semi-trsparent gray overlaping polygons. Only one polygon is visible each time thought the use of time manager,         to simulate the development of the smoke.  
+* Smoke, semi-trasparent gray overlaping polygons. Only one polygon is visible each time thought the use of time manager,         to simulate the development of the smoke.  
 * Obstacles, black polygons
 * Hydrants, semi-transparent red hydrants
 * Available Hydrants, red hydrants (bigger than hydrants)
