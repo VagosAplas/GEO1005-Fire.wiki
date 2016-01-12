@@ -84,4 +84,4 @@
   
 * Click Save button to save the canvas as a .png image named as “Map” under the project folder.
 
-[](https://youtu.be/r55gDyo335w)
+[![Quick-start Guide](https://github.com/VagosAplas/GEO1005-Fire/blob/master/Capture.PNG)](https://youtu.be/r55gDyo335w)
