@@ -1,4 +1,4 @@
-### Command and Control System for Fire in the Center of Delft
+### Command and Control System for Fire in the Centre of Delft
 
 **Authors:**
 
