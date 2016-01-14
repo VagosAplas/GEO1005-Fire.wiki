@@ -72,7 +72,7 @@
    
 * First, click the Get Threatened Area. The buildings threatened by the smoke are stored in layer Threatened_Build. Update the Threatened buildings, while the smoke is spreading.
 
-**Reporting tab:**
+### Reporting tab:
 
 ![](https://github.com/VagosAplas/GEO1005-Fire/blob/master/step%20by%20ste%20pictures/15.png) 
   
